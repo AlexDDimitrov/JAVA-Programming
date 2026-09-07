@@ -9,6 +9,7 @@
 
         <class>JavaDatabaseConnectivity.JPA.music.Artist</class>
         <class>JavaDatabaseConnectivity.JPA.music.Album</class>
+        <class>JavaDatabaseConnectivity.JPA.music.Song</class>
 
         <properties>
             <property name="jakarta.persistence.jdbc.driver" value="com.mysql.cj.jdbc.Driver"/>
