@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.GridPane?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.layout.GridPane?>
+<!--<VBox alignment="CENTER" spacing="20.0" xmlns:fx="http://javafx.com/fxml"-->
+<!--      fx:controller="com.example.udemycourcejavafx.HelloController">-->
+<!--    <padding>-->
+<!--        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0"/>-->
+<!--    </padding>-->
+
+<!--    <Label fx:id="welcomeText"/>-->
+<!--    <Button text="Hello!" onAction="#onHelloButtonClick"/>-->
+<!--</VBox>-->
+
+<?import javafx.scene.layout.ColumnConstraints?>
+<!--<GridPane fx:controller="com.example.udemycourcejavafx.HelloController"-->
+<!--          xmlns:fx="http://javafx.com/fxml" alignment="CENTER" hgap="10" vgap="10"-->
+<!--          gridLinesVisible="true">-->
+
+<!--&lt;!&ndash;    <columnConstraints>&ndash;&gt;-->
+<!--&lt;!&ndash;        <ColumnConstraints percentWidth="50.0"/>&ndash;&gt;-->
+<!--&lt;!&ndash;        <ColumnConstraints percentWidth="50.0"/>&ndash;&gt;-->
+<!--&lt;!&ndash;    </columnConstraints>&ndash;&gt;-->
+
+<!--    <Button text="Button 1" GridPane.rowIndex="0" GridPane.columnIndex="0" GridPane.halignment="CENTER"/>-->
+<!--    <Button text="Button 2" GridPane.rowIndex="0" GridPane.columnIndex="1"/>-->
+<!--    <Button text="Button Three" GridPane.rowIndex="1" GridPane.columnIndex="0"/>-->
+<!--    <Button text="Button 4" GridPane.rowIndex="1" GridPane.columnIndex="1"/>-->
+<!--    <Button text="Button 5- Super looong" GridPane.rowIndex="2" GridPane.columnIndex="0" GridPane.columnSpan="2"/>-->
+<!--</GridPane>-->
+
+<!--<?import javafx.scene.layout.HBox?>-->
+<!--<HBox fx:controller="com.example.udemycourcejavafx.HelloController"-->
+<!--      xmlns:fx="http://javafx.com/fxml" alignment="bottom_right"-->
+<!--      style="-fx-border-color: red; -fx-border-width: 3; -fx-border-style: dashed"-->
+<!--      spacing="10">-->
+<!--    <padding>-->
+<!--        <Insets bottom="10" right="10"/>-->
+<!--    </padding>-->
+
+<!--    <Button text="Okay" prefWidth="90"/>-->
+<!--    <Button text="Cancel" prefWidth="90"/>-->
+<!--    <Button text="Help" prefWidth="90"/>-->
+<!--</HBox>-->
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+
+<!--<BorderPane fx:controller="com.example.udemycourcejavafx.HelloController"-->
+<!--            xmlns:fx="http://javafx.com/fxml">-->
+<!--    <top>-->
+<!--        <Label text="This label is in the top position"-->
+<!--               alignment="center"-->
+<!--               BorderPane.alignment="center"-->
+<!--               style="-fx-border-color: blue; -fx-border-width: 3; -fx-border-style: dashed;"/>-->
+<!--    </top>-->
+
+<!--    <center>-->
+<!--        <Label text="This label is in the center position and has really loooooooooooooooooooooooooooooong text"/>-->
+<!--    </center>-->
+
+<!--    <left>-->
+<!--        <Label text="This label is in the left position" alignment="center"/>-->
+<!--    </left>-->
+
+<!--    <right>-->
+<!--        <Label text="This label is in the right position"/>-->
+<!--    </right>-->
+
+<!--    <bottom>-->
+<!--        <HBox spacing="10" alignment="bottom_right">-->
+<!--            <padding>-->
+<!--                <Insets bottom="10" right="10"/>-->
+<!--            </padding>-->
+<!--            <Button text="Okay" prefWidth="90"/>-->
+<!--            <Button text="Cancel" prefWidth="90"/>-->
+<!--            <Button text="Help" prefWidth="90"/>-->
+<!--        </HBox>-->
+<!--    </bottom>-->
+<!--</BorderPane>-->
+
+<!--<?import javafx.scene.layout.StackPane?>-->
+<!--<StackPane fx:controller="com.example.udemycourcejavafx.HelloController"-->
+<!--           xmlns:fx="http://javafx.com/fxml">-->
+<!--    <Label text="The label text" style="-fx-background-color: green"/>-->
+<!--    <Button text="Button One" style="-fx-background-color: red"/>-->
+<!--    <Label text="The second label text" style="-fx-background-color: blue"/>-->
+
+<!--</StackPane>-->
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.ToggleGroup?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.ToggleButton?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.collections.FXCollections?>
+<?import java.lang.String?>
+<?import javafx.scene.control.ChoiceBox?>
+<?import javafx.scene.control.Slider?>
+<?import javafx.scene.control.Spinner?>
+<?import javafx.scene.control.ColorPicker?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.TitledPane?>
+<?import javafx.scene.control.Accordion?>
+<!--<GridPane fx:controller="com.example.udemycourcejavafx.HelloController"-->
+<!--          xmlns:fx="http://javafx.com/fxml" alignment="center" hgap="10" vgap="10">-->
+<!--    <Button GridPane.rowIndex="0" GridPane.columnIndex="0" text="Click me">-->
+<!--        <graphic>-->
+<!--            <ImageView>-->
+<!--                <Image url="@/samples/resources/images/Warning.gif"/>-->
+<!--            </ImageView>-->
+<!--        </graphic>-->
+<!--    </Button>-->
+<!--    <Label GridPane.rowIndex="0" GridPane.columnIndex="1" text="This is a label"-->
+<!--            textFill="blue" WrapText="true">-->
+<!--        <font>-->
+<!--            <Font name="Arial italic" size="12"/>-->
+<!--        </font>-->
+<!--        <graphic>-->
+<!--            <ImageView>-->
+<!--                <Image url="@/samples/resources/images/Delete16.gif"/>-->
+<!--            </ImageView>-->
+<!--        </graphic>-->
+<!--    </Label>-->
+
+<!--    <fx:define>-->
+<!--        <ToggleGroup fx:id="colorToggleGroup"/>-->
+<!--    </fx:define>-->
+
+<!--    <VBox GridPane.rowIndex="0" GridPane.columnIndex="2">-->
+<!--        <RadioButton text="Red" toggleGroup="$colorToggleGroup"/>-->
+<!--        <RadioButton text="Blue" toggleGroup="$colorToggleGroup"/>-->
+<!--        <RadioButton text="Green" toggleGroup="$colorToggleGroup"/>-->
+<!--    </VBox>-->
+
+<!--    <VBox GridPane.rowIndex="3">-->
+<!--        <CheckBox text="Subscribe to our newsletter"/>-->
+<!--        <CheckBox text="Subscribe to our newsletter"  indeterminate="true"/>-->
+<!--    </VBox>-->
+
+<!--    <HBox GridPane.rowIndex="4">-->
+<!--        <ToggleButton text="Toggle 1"/>-->
+<!--        <ToggleButton text="Toggle 2"/>-->
+<!--        <ToggleButton text="Toggle 3"/>-->
+<!--    </HBox>-->
+
+<!--    <TextField GridPane.rowIndex="5" GridPane.columnIndex="0"/>-->
+<!--    <PasswordField GridPane.rowIndex="5" GridPane.columnIndex="1"/>-->
+
+<!--    <ComboBox GridPane.rowIndex="6" GridPane.columnIndex="0">-->
+<!--        <items>-->
+<!--            <FXCollections fx:factory="observableArrayList">-->
+<!--                <String fx:value="Option 1"/>-->
+<!--                <String fx:value="Option 2"/>-->
+<!--                <String fx:value="Option 3"/>-->
+<!--                <String fx:value="Option 4"/>-->
+<!--                <String fx:value="Option 5"/>-->
+<!--            </FXCollections>-->
+<!--        </items>-->
+<!--        <value>-->
+<!--            <String fx:value="Option 1"/>-->
+<!--        </value>-->
+<!--    </ComboBox>-->
+
+<!--    <ChoiceBox GridPane.rowIndex="6" GridPane.columnIndex="1">-->
+<!--        <items>-->
+<!--            <FXCollections fx:factory="observableArrayList">-->
+<!--                <String fx:value="cb 1"/>-->
+<!--                <String fx:value="cb 2"/>-->
+<!--                <String fx:value="cb 3"/>-->
+<!--                <String fx:value="cb 4"/>-->
+<!--                <String fx:value="cb 5"/>-->
+<!--            </FXCollections>-->
+<!--        </items>-->
+<!--    </ChoiceBox>-->
+
+<!--    <Slider GridPane.rowIndex="7" GridPane.columnIndex="0" GridPane.columnSpan="4" min="0" max="100" showTickLabels="true" showTickMarks="true" minorTickCount="4" snapToTicks="true"/>-->
+<!--    <Spinner GridPane.rowIndex="7" GridPane.columnIndex="4" min="0" max="100" editable="true" initialValue="50"/>-->
+
+<!--    <ColorPicker GridPane.rowIndex="8" GridPane.columnIndex="0"/>-->
+<!--    <DatePicker GridPane.rowIndex="8" GridPane.columnIndex="1"/>-->
+
+<!--    <Accordion GridPane.rowIndex="8" GridPane.columnIndex="2">-->
+<!--        <panes>-->
+<!--            <TitledPane text="Titled Pane">-->
+<!--                <Label text="Label 1 in titled pane"/>-->
+<!--            </TitledPane>-->
+<!--            <TitledPane text="Titled Pane">-->
+<!--                <Label text="Label 2 in titled pane"/>-->
+<!--            </TitledPane>-->
+<!--            <TitledPane text="Titled Pane">-->
+<!--                <Label text="Label 3 in titled pane"/>-->
+<!--            </TitledPane>-->
+<!--        </panes>-->
+<!--    </Accordion>-->
+<!-- </GridPane>-->
+
+<GridPane fx:controller="com.example.udemycourcejavafx.HelloController"
+          xmlns:fx="http://javafx.com/fxml" alignment="center" hgap="10" vgap="10">
+    <TextField fx:id="nameField" GridPane.rowIndex="0" GridPane.columnIndex="0"
+    onKeyReleased="#handleKeyReleased"/>
+    <Button fx:id="helloButton" text="Say Hello" GridPane.rowIndex="1" GridPane.columnIndex="0"
+            onAction="#onButtonClicked"/>
+    <Button fx:id="byeButton"  text="Say Bye" GridPane.rowIndex="1" GridPane.columnIndex="1"
+            onAction="#onButtonClicked"/>
+    <CheckBox fx:id="ourCheckBox" text="Clear the field after saying hello or bye" GridPane.rowIndex="2" GridPane.columnIndex="0" GridPane.columnSpan="2"
+    onAction="#handleChange"/>
+    <Label fx:id="ourLabel" text="Nothing has happened" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+
+
+</GridPane>
